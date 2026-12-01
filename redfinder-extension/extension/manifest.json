@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "RedFinder – Desktop Red Target Clicker",
+  "version": "1.0.0",
+  "description": "Finds the largest red area on the Windows desktop and moves/clicks the real cursor.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtEjNlDLadGWaJ5WHOQ+3Dsy79o/ajktUf4thuS7jBkCbonTAoFKMvkK/GXa68UyVDPtupk2oy8Q+UTCgmVtmZHCJ8W6R2WyMxb83aIVGrNrdSFda67LxB1495+P+lAOmtx0lPDPLIjG7io6083J6Xbp9HEDgQqOQX7gK/8eLE5x5fCZdy9XcOozN318jre/AqD2eqV1BmR2W5ByA//YCpFNQBO5tGhDvNQKJInW8wLGuRiV4o+62mU8x8jWeFsJJuiIoEI7sl+RFOcEjyOk1pQE41ajFqGvg1cAFKcfcl4BrU4aCFHpSo8VKufboRoSIG8pGmZNArPI1lJHaOyNU6QIDAQAB",
+  "permissions": ["nativeMessaging", "storage"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "RedFinder",
+    "default_popup": "popup.html"
+  }
+}

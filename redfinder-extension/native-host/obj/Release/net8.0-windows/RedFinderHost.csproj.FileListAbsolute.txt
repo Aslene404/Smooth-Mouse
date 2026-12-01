@@ -1,0 +1,14 @@
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\bin\Release\net8.0-windows\RedFinderHost.exe
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\bin\Release\net8.0-windows\RedFinderHost.deps.json
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\bin\Release\net8.0-windows\RedFinderHost.runtimeconfig.json
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\bin\Release\net8.0-windows\RedFinderHost.dll
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\bin\Release\net8.0-windows\RedFinderHost.pdb
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\RedFinderHost.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\RedFinderHost.AssemblyInfoInputs.cache
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\RedFinderHost.AssemblyInfo.cs
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\RedFinderHost.csproj.CoreCompileInputs.cache
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\RedFinderHost.dll
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\refint\RedFinderHost.dll
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\RedFinderHost.pdb
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\RedFinderHost.genruntimeconfig.cache
+C:\Users\HOH FLUTTER 1\Desktop\RedFinder-Chrome-Extension-NETFIX\redfinder-extension\native-host\obj\Release\net8.0-windows\ref\RedFinderHost.dll

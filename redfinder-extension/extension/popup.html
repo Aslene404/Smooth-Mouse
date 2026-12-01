@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RedFinder</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo">R</div>
+      <div><h1>RedFinder</h1><p>Windows desktop controller</p></div>
+      <span id="stateDot" class="dot"></span>
+    </header>
+    <section class="status-card">
+      <div class="status-line"><span id="stateLabel">Disconnected</span><span id="coords"></span></div>
+      <p id="statusMessage">Connects to the Windows helper when you press Start.</p>
+    </section>
+    <div class="actions">
+      <button id="start" class="primary">Start scanning</button>
+      <button id="stop" class="secondary" disabled>Stop</button>
+    </div>
+    <details open>
+      <summary>Detection</summary>
+      <div class="grid">
+        <label>Target color<input id="targetColor" type="color" value="#EFF3F6"><small>Default #EFF3F6</small></label>
+        <label>Color tolerance<input id="tolerance" type="number" min="0" max="255" value="1"><small>Allowed ± per channel</small></label>
+        <label>Minimum area (px)<input id="minArea" type="number" min="1" max="1000000" value="150"></label>
+        <label>Search timeout (seconds)<input id="timeout" type="number" min="0" max="3600" value="15"><small>0 = search forever</small></label>
+        <label>Scan interval (ms)<input id="interval" type="number" min="50" max="5000" value="250"></label>
+      </div>
+    </details>
+    <details open>
+      <summary>Click behavior</summary>
+      <div class="grid two">
+        <label>Mouse button<select id="clickButton"><option value="Left">Left</option><option value="Right">Right</option></select></label>
+        <label>Movement duration (seconds)<input id="duration" type="number" min="0" max="30" step="0.1" value="0"><small>0 = automatic, based on distance</small></label>
+      </div>
+      <label class="check"><input id="doubleClick" type="checkbox"> Double-click each click action</label>
+    </details>
+    <details>
+      <summary>Movement shape</summary>
+      <div class="grid two">
+        <label>Minimum arc bend<input id="minBend" type="number" min="0" max="1" step="0.01" value="0.08"></label>
+        <label>Maximum arc bend<input id="maxBend" type="number" min="0" max="1" step="0.01" value="0.40"></label>
+        <label>Minimum speed events<input id="minEvents" type="number" min="0" max="10" value="2"></label>
+        <label>Maximum speed events<input id="maxEvents" type="number" min="1" max="10" value="3"></label>
+      </div>
+    </details>
+    <footer>Runs on the entire Windows desktop, not just the browser tab.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
